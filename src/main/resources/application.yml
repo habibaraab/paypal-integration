@@ -4,9 +4,9 @@ spring:
 
 stripe:
   api:
-    key: ${STRIPE_SECRET_KEY:sk_test_51T0rgUDyisEZ6Octm1BKXCGZ5ydG9NzPRMz445KOI76nDWeSJShsMSKZFQ1swGAV1O7owCHe5xLseygBkIGdOnA400jbwOdip9}
+    key: ${STRIPE_SECRET_KEY}
 
-    webhook-secret: ${STRIPE_WEBHOOK_SECRET:whsec_79d007b884a3c904a1245314c2ba2c56b34732a68681eb599fac629b356ddef8}
+    webhook-secret: ${STRIPE_WEBHOOK_SECRET}
 
 server:
   port: 8080
